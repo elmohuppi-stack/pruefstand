@@ -1,8 +1,8 @@
-# __SLUG__
+# pruefstand
 
 Eine Zeile: was die App tut und für wen.
 
-**Adresse:** __PUBLIC_URL__ · **Server:** nuernberg-16gb · **Plattform:** [platform](https://github.com/elmohuppi-stack/platform)
+**Adresse:** https://pruefstand.elmarhepp.de/ · **Server:** nuernberg-16gb · **Plattform:** [platform](https://github.com/elmohuppi-stack/platform)
 
 ## Entwickeln
 

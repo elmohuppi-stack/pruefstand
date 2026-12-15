@@ -1,8 +1,8 @@
-# __SLUG__ — Servicename trägt den Slug (im geteilten Netz sind Servicenamen global,
+# pruefstand — Servicename trägt den Slug (im geteilten Netz sind Servicenamen global,
 # platform/ARCHITEKTUR.md 6.1). Der Port kommt aus .env (WEB_PORT), die vergibt app-new.
 services:
-  __SLUG__-web:
-    container_name: __SLUG__-web
+  pruefstand-web:
+    container_name: pruefstand-web
     build: .
     ports:
       - "127.0.0.1:${WEB_PORT}:80"

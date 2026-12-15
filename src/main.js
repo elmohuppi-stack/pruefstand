@@ -1,1 +1,1 @@
-document.getElementById('app').textContent = '__SLUG__ läuft.';
+document.getElementById('app').textContent = 'pruefstand läuft.';
